@@ -105,6 +105,9 @@
 - Enables scalable and maintainable AI-assisted coding.
 
 ## ⚠️ Limitations and Risks of AI Coding
+
+![AI code risk](https://github.com/user-attachments/assets/48e88992-a060-42ed-b89c-d6b623ca0733)
+
 - AI cannot guarantee security or prevent data theft.
 - Logical flaws in code may go unnoticed without expert review.
 - Code review time increases due to AI’s error frequency.
